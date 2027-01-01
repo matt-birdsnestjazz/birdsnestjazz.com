@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Über mich — Bird's Nest</title>
+<meta name="description" content="Matteo Bolognini, Jazzsaxophonist aus Bologna, hat Bird's Nest entwickelt.">
+<meta name="theme-color" content="#0b0907">
+<meta property="og:title" content="Über mich — Bird's Nest">
+<meta property="og:description" content="Matteo Bolognini, Jazzsaxophonist aus Bologna, hat Bird's Nest entwickelt.">
+<meta property="og:image" content="https://birdsnestjazz.com/assets/img/icona.png">
+<script>/* Un indirizzo vecchio (privacy.html, index.html) si vede pulito, senza ricaricare. */
+if (/\.html$/.test(location.pathname)) history.replaceState(null, "", location.pathname.replace(/(index)?\.html$/, "") + location.search + location.hash);</script>
+<link rel="canonical" href="https://birdsnestjazz.com/de/ueber-mich">
+<link rel="alternate" hreflang="it" href="https://birdsnestjazz.com/chi-sono">
+<link rel="alternate" hreflang="en" href="https://birdsnestjazz.com/en/about">
+<link rel="alternate" hreflang="de" href="https://birdsnestjazz.com/de/ueber-mich">
+<link rel="alternate" hreflang="es" href="https://birdsnestjazz.com/es/sobre-mi">
+<link rel="alternate" hreflang="fr" href="https://birdsnestjazz.com/fr/a-propos">
+<link rel="alternate" hreflang="x-default" href="https://birdsnestjazz.com/chi-sono">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/stile.css?v=7d4d4c67">
+<script>/* Le animazioni partono solo se il movimento non è ridotto. */
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("anim");</script>
+<script src="/assets/animazioni.js?v=61e92c38" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/de/" aria-label="Bird's Nest"><img src="/assets/img/icona.png" alt=""><span>Bird's Nest</span></a>
+<nav><a href="/de/#funktionen" class="wide">Funktionen</a><a href="/de/#kostenlos" class="wide">Kostenlos</a><a href="/de/ueber-mich" aria-current="page" class="wide">Über mich</a><a href="/de/hilfe" class="wide">Hilfe</a><a href="/de/datenschutz" class="wide">Datenschutz</a><a href="/de/unterstuetzen" class="give-nav">Unterstützen</a><details class="langs"><summary aria-label="Sprache"><span class="flag">🇩🇪</span><span class="code">DE</span></summary><ul><li><a href="/chi-sono" hreflang="it" lang="it"><span class="flag">🇮🇹</span>Italiano</a></li><li><a href="/en/about" hreflang="en" lang="en"><span class="flag">🇬🇧</span>English</a></li><li><a href="/de/ueber-mich" hreflang="de" lang="de" aria-current="true"><span class="flag">🇩🇪</span>Deutsch</a></li><li><a href="/es/sobre-mi" hreflang="es" lang="es"><span class="flag">🇪🇸</span>Español</a></li><li><a href="/fr/a-propos" hreflang="fr" lang="fr"><span class="flag">🇫🇷</span>Français</a></li></ul></details><details class="menu"><summary aria-label="Menü"><svg class="ico-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ico-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary><ul><li><a href="/de/#funktionen">Funktionen</a></li><li><a href="/de/#kostenlos">Kostenlos</a></li><li><a href="/de/ueber-mich" aria-current="page">Über mich</a></li><li><a href="/de/hilfe">Hilfe</a></li><li><a href="/de/datenschutz">Datenschutz</a></li></ul></details></nav>
+</div></header>
+<script>/* I menu (lingue e tendina) si chiudono toccando fuori o scegliendo una voce; se ne apre uno alla volta. */
+document.addEventListener("click", e => document.querySelectorAll(".top details[open]").forEach(d => { if (!d.contains(e.target) || e.target.closest("a")) d.open = false; }));
+document.querySelectorAll(".top details").forEach(d => d.addEventListener("toggle", () => { if (d.open) document.querySelectorAll(".top details[open]").forEach(o => { if (o !== d) o.open = false; }); }));
+document.addEventListener("keydown", e => { if (e.key === "Escape") document.querySelectorAll(".top details[open]").forEach(d => d.open = false); });</script>
+<main class="doc about">
+<h1>Über mich</h1>
+<p>Ich bin Matteo Bolognini, Saxophonist. Ich bin 2008 in Bologna geboren und spiele Alt- und Tenorsaxophon.</p><p>Mit dem Saxophon habe ich in meinem ersten Jahr am Gymnasium angefangen, am Musikgymnasium Lucio Dalla (Liceo Laura Bassi), bei meinem Lehrer Marco Ferri. Der Jazz hat mich sofort gepackt und ist meine größte Leidenschaft geworden. Es waren fünf anstrengende Jahre: Jetzt bin ich im letzten Schuljahr und im ersten Jahr am Konservatorium „G. B. Martini“ in Bologna.</p><p>Vieles von dem, was ich kann, verdanke ich auch meinem besten Freund Gioele Zelotti. Beim gemeinsamen Spielen hat er mir unglaublich viel beigebracht und mich auf ein neues Level gebracht: Ohne ihn wäre ich nicht da, wo ich heute bin.</p><p>So ist Bird's Nest entstanden: Ich brauchte einen einzigen Ort zum Üben, mit meinen Play-alongs, den Stücken und meinen Transkriptionen. Ich habe sie für mich gemacht, und jetzt benutze ich sie jeden Tag.</p>
+<div class="contact"><p style="margin:0">Bei Problemen, Ideen oder Hinweisen: <a href="mailto:support@birdsnestjazz.com">support@birdsnestjazz.com</a></p></div>
+</main>
+<footer><div class="wrap">
+<span class="sp">© 2027 Matteo Bolognini</span>
+<a href="/de/ueber-mich">Über mich</a>
+<a href="/de/hilfe">Hilfe</a>
+<a href="/de/datenschutz">Datenschutz</a>
+<a href="/de/unterstuetzen">Unterstützen</a>
+</div></footer>
+</body>
+</html>

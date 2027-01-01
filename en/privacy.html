@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy — Bird's Nest</title>
+<meta name="description" content="Bird's Nest does not collect personal data. It has no accounts, ads, analytics or tracking, and it sends nothing you do in the app to any server.">
+<meta name="theme-color" content="#0b0907">
+<meta property="og:title" content="Privacy — Bird's Nest">
+<meta property="og:description" content="Bird's Nest does not collect personal data. It has no accounts, ads, analytics or tracking, and it sends nothing you do in the app to any server.">
+<meta property="og:image" content="https://birdsnestjazz.com/assets/img/icona.png">
+<script>/* Un indirizzo vecchio (privacy.html, index.html) si vede pulito, senza ricaricare. */
+if (/\.html$/.test(location.pathname)) history.replaceState(null, "", location.pathname.replace(/(index)?\.html$/, "") + location.search + location.hash);</script>
+<link rel="canonical" href="https://birdsnestjazz.com/en/privacy">
+<link rel="alternate" hreflang="it" href="https://birdsnestjazz.com/privacy">
+<link rel="alternate" hreflang="en" href="https://birdsnestjazz.com/en/privacy">
+<link rel="alternate" hreflang="de" href="https://birdsnestjazz.com/de/datenschutz">
+<link rel="alternate" hreflang="es" href="https://birdsnestjazz.com/es/privacidad">
+<link rel="alternate" hreflang="fr" href="https://birdsnestjazz.com/fr/confidentialite">
+<link rel="alternate" hreflang="x-default" href="https://birdsnestjazz.com/privacy">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/stile.css?v=7d4d4c67">
+<script>/* Le animazioni partono solo se il movimento non è ridotto. */
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("anim");</script>
+<script src="/assets/animazioni.js?v=61e92c38" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/en/" aria-label="Bird's Nest"><img src="/assets/img/icona.png" alt=""><span>Bird's Nest</span></a>
+<nav><a href="/en/#features" class="wide">Features</a><a href="/en/#free" class="wide">Free</a><a href="/en/about" class="wide">About me</a><a href="/en/support" class="wide">Support</a><a href="/en/privacy" aria-current="page" class="wide">Privacy</a><a href="/en/donate" class="give-nav">Donate</a><details class="langs"><summary aria-label="Language"><span class="flag">🇬🇧</span><span class="code">EN</span></summary><ul><li><a href="/privacy" hreflang="it" lang="it"><span class="flag">🇮🇹</span>Italiano</a></li><li><a href="/en/privacy" hreflang="en" lang="en" aria-current="true"><span class="flag">🇬🇧</span>English</a></li><li><a href="/de/datenschutz" hreflang="de" lang="de"><span class="flag">🇩🇪</span>Deutsch</a></li><li><a href="/es/privacidad" hreflang="es" lang="es"><span class="flag">🇪🇸</span>Español</a></li><li><a href="/fr/confidentialite" hreflang="fr" lang="fr"><span class="flag">🇫🇷</span>Français</a></li></ul></details><details class="menu"><summary aria-label="Menu"><svg class="ico-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ico-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary><ul><li><a href="/en/#features">Features</a></li><li><a href="/en/#free">Free</a></li><li><a href="/en/about">About me</a></li><li><a href="/en/support">Support</a></li><li><a href="/en/privacy" aria-current="page">Privacy</a></li></ul></details></nav>
+</div></header>
+<script>/* I menu (lingue e tendina) si chiudono toccando fuori o scegliendo una voce; se ne apre uno alla volta. */
+document.addEventListener("click", e => document.querySelectorAll(".top details[open]").forEach(d => { if (!d.contains(e.target) || e.target.closest("a")) d.open = false; }));
+document.querySelectorAll(".top details").forEach(d => d.addEventListener("toggle", () => { if (d.open) document.querySelectorAll(".top details[open]").forEach(o => { if (o !== d) o.open = false; }); }));
+document.addEventListener("keydown", e => { if (e.key === "Escape") document.querySelectorAll(".top details[open]").forEach(d => d.open = false); });</script>
+<main class="doc">
+<h1>Privacy</h1>
+<p class="date">Updated December 29, 2026</p>
+<h2>In short</h2><p>Bird's Nest does not collect personal data. It has no accounts, ads, analytics or tracking, and it sends nothing you do in the app to any server.</p><h2>What stays on your device</h2><p>Tunes, charts, playlists, your diary, settings, recordings and the tracks you import into Transcribe are stored only on your device. The widget reads them on the same device.</p><h2>Microphone</h2><p>The app uses the microphone only when you use the tuner or record yourself playing. The audio is processed on the device and is never sent anywhere.</p><h2>Splitting the parts</h2><p>Parts are split on the device. On iPhone and iPad, the model that does it is downloaded from the App Store the first time it's needed: none of your recordings is sent.</p><h2>Backups and exported files</h2><p>When you export a backup, a recording or a separated part, you choose where to save it (for example in the Files app or iCloud Drive). From there, the rules of the service you chose apply.</p><h2>Reminders</h2><p>Practice reminders are notifications scheduled on the device: they don't go through any server.</p><h2>Children</h2><p>The app is suitable for everyone and collects no one's data, children included.</p><h2>Changes</h2><p>If this page changes, the date above is updated.</p>
+<div class="contact"><p style="margin:0">Questions about privacy: <a href="mailto:support@birdsnestjazz.com">support@birdsnestjazz.com</a></p></div>
+</main>
+<footer><div class="wrap">
+<span class="sp">© 2027 Matteo Bolognini</span>
+<a href="/en/about">About me</a>
+<a href="/en/support">Support</a>
+<a href="/en/privacy">Privacy</a>
+<a href="/en/donate">Donate</a>
+</div></footer>
+</body>
+</html>

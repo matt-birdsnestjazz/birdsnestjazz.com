@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bird's Nest — La app para estudiar jazz</title>
+<meta name="description" content="La app que uso cada día para estudiar jazz: mis play-alongs en orden, más de 1400 standards, una banda siempre lista, transcripción, metrónomo, afinador y entrenamiento auditivo. Para iPhone, iPad y Mac.">
+<meta name="theme-color" content="#0b0907">
+<meta property="og:title" content="Bird's Nest — La app para estudiar jazz">
+<meta property="og:description" content="La app que uso cada día para estudiar jazz: mis play-alongs en orden, más de 1400 standards, una banda siempre lista, transcripción, metrónomo, afinador y entrenamiento auditivo. Para iPhone, iPad y Mac.">
+<meta property="og:image" content="https://birdsnestjazz.com/assets/img/icona.png">
+<script>/* Un indirizzo vecchio (privacy.html, index.html) si vede pulito, senza ricaricare. */
+if (/\.html$/.test(location.pathname)) history.replaceState(null, "", location.pathname.replace(/(index)?\.html$/, "") + location.search + location.hash);</script>
+<link rel="canonical" href="https://birdsnestjazz.com/es/">
+<link rel="alternate" hreflang="it" href="https://birdsnestjazz.com/">
+<link rel="alternate" hreflang="en" href="https://birdsnestjazz.com/en/">
+<link rel="alternate" hreflang="de" href="https://birdsnestjazz.com/de/">
+<link rel="alternate" hreflang="es" href="https://birdsnestjazz.com/es/">
+<link rel="alternate" hreflang="fr" href="https://birdsnestjazz.com/fr/">
+<link rel="alternate" hreflang="x-default" href="https://birdsnestjazz.com/">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/stile.css?v=7d4d4c67">
+<script>/* Le animazioni partono solo se il movimento non è ridotto. */
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("anim");</script>
+<script src="/assets/animazioni.js?v=61e92c38" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/es/" aria-label="Bird's Nest"><img src="/assets/img/icona.png" alt=""><span>Bird's Nest</span></a>
+<nav><a href="/es/#funciones" class="wide">Funciones</a><a href="/es/#gratis" class="wide">Gratis</a><a href="/es/sobre-mi" class="wide">Sobre mí</a><a href="/es/soporte" class="wide">Soporte</a><a href="/es/privacidad" class="wide">Privacidad</a><a href="/es/apoyar" class="give-nav">Apoyar</a><details class="langs"><summary aria-label="Idioma"><span class="flag">🇪🇸</span><span class="code">ES</span></summary><ul><li><a href="/" hreflang="it" lang="it"><span class="flag">🇮🇹</span>Italiano</a></li><li><a href="/en/" hreflang="en" lang="en"><span class="flag">🇬🇧</span>English</a></li><li><a href="/de/" hreflang="de" lang="de"><span class="flag">🇩🇪</span>Deutsch</a></li><li><a href="/es/" hreflang="es" lang="es" aria-current="true"><span class="flag">🇪🇸</span>Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr"><span class="flag">🇫🇷</span>Français</a></li></ul></details><details class="menu"><summary aria-label="Menú"><svg class="ico-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ico-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary><ul><li><a href="/es/#funciones">Funciones</a></li><li><a href="/es/#gratis">Gratis</a></li><li><a href="/es/sobre-mi">Sobre mí</a></li><li><a href="/es/soporte">Soporte</a></li><li><a href="/es/privacidad">Privacidad</a></li></ul></details></nav>
+</div></header>
+<script>/* I menu (lingue e tendina) si chiudono toccando fuori o scegliendo una voce; se ne apre uno alla volta. */
+document.addEventListener("click", e => document.querySelectorAll(".top details[open]").forEach(d => { if (!d.contains(e.target) || e.target.closest("a")) d.open = false; }));
+document.querySelectorAll(".top details").forEach(d => d.addEventListener("toggle", () => { if (d.open) document.querySelectorAll(".top details[open]").forEach(o => { if (o !== d) o.open = false; }); }));
+document.addEventListener("keydown", e => { if (e.key === "Escape") document.querySelectorAll(".top details[open]").forEach(d => d.open = false); });</script>
+<main>
+<section class="hero"><div class="wrap">
+<div class="app-icon"><video src="/assets/img/avvio.mp4" poster="/assets/img/icona.png" autoplay muted playsinline loop aria-hidden="true"></video></div>
+<h1>La app que uso cada día<br><em>para estudiar jazz.</em></h1>
+<p class="lead">Tenía todo el material desperdigado por el ordenador y, para transcribir un solo, usaba tres programas distintos. Así que me hice una app que lo tiene todo en un mismo sitio: mis play-alongs, los temas, la transcripción, la armonía y el oído.</p>
+<p class="sign">— <a href="/es/sobre-mi">Matteo, saxofonista</a></p>
+<div class="cta"><span class="badge"> Muy pronto en el App Store</span></div>
+<p class="devices">iPhone · iPad · Mac</p>
+</div></section>
+<section class="showcase"><div class="wrap"><img src="/assets/img/en/mac-6-oggi.png" alt="Bird's Nest"></div></section>
+<section class="features" id="funciones"><div class="wrap">
+<article class="feature">
+<div class="text"><p class="kicker">Temas</p><h2>Más de 1400 standards, y tus play-alongs.</h2><p>Los cifrados están listos para tocar, ya en la tonalidad de tu instrumento, y puedes corregirlos o escribir los tuyos. Enlazas la carpeta donde guardas tus play-alongs y la app los ordena por volumen y disco y los asocia a los temas: abres un standard y la grabación ya está ahí. Así tocas con músicos de verdad, los que tú has elegido.</p></div>
+<div class="shot"><img src="/assets/img/en/mac-2-brani.png" alt="Temas" loading="lazy"></div>
+</article>
+<article class="feature">
+<div class="text"><p class="kicker">La base</p><h2>Una banda siempre lista.</h2><p>Cuando no tienes una grabación, la app toca contigo: batería, contrabajo y piano, en cualquier tonalidad y a cualquier tempo, del swing a la bossa. No sustituye a las personas de verdad, pero la he ido ajustando hasta que me ha gustado de verdad.</p></div>
+<div class="shot"><img src="/assets/img/en/mac-1-base.png" alt="La base" loading="lazy"></div>
+</article>
+<article class="feature">
+<div class="text"><p class="kicker">Transcribir</p><h2>Transcribir sin volverse loco.</h2><p>Antes abría el audio en un programa, lo ralentizaba en otro y nunca encontraba dónde lo había dejado. Aquí abres el archivo, lo ralentizas sin cambiar la afinación, pones marcadores y repites un fragmento de A a B. Si hace falta, separas batería, bajo y piano de los vientos para oír mejor al solista.</p></div>
+<div class="shot"><img src="/assets/img/en/mac-3-trascrivi.png" alt="Transcribir" loading="lazy"></div>
+</article>
+<article class="feature">
+<div class="text"><p class="kicker">Metrónomo y afinador</p><h2>El tempo y la afinación.</h2><p>Un metrónomo con batería de verdad, compases irregulares y una escalera de tempos para ir subiendo poco a poco. El afinador te dice al momento si estás bajo o alto.</p></div>
+<div class="shot"><img src="/assets/img/en/mac-4-metronomo.png" alt="Metrónomo y afinador" loading="lazy"></div>
+</article>
+<article class="feature">
+<div class="text"><p class="kicker">Entrenador</p><h2>Un poco de oído cada día.</h2><p>Intervalos, acordes, escalas, lectura y teclado, de lo fácil a lo difícil. Diez minutos al día hacen más que una tarde entera de vez en cuando.</p></div>
+<div class="shot"><img src="/assets/img/en/mac-5-allenatore.png" alt="Entrenador" loading="lazy"></div>
+</article>
+<article class="feature">
+<div class="text"><p class="kicker">El diario</p><h2>Tu estudio se apunta solo.</h2><p>Cada vez que estudias, la app lo apunta: minutos, días seguidos y objetivo del día. Ver los días seguidos ayuda más de lo que pensaba.</p></div>
+<div class="shot phone"><img src="/assets/img/en/iphone-oggi.jpg" alt="El diario" loading="lazy"></div>
+</article>
+</div></section>
+<section class="grows"><div class="wrap">
+<h2>La actualizo continuamente.</h2>
+<p>Bird's Nest crece con lo que me sugieren los amigos con los que toco y con las ideas que voy encontrando. Si echas algo en falta, escríbeme.</p>
+<p><a href="/es/sobre-mi">Sobre mí →</a></p>
+</div></section>
+<section class="phones"><div class="wrap"><h2>También en el bolsillo.</h2><div class="carousel"><button class="nav prev" type="button" aria-label="Anterior">‹</button><div class="strip"><img src="/assets/img/en/iphone-01.jpg" alt="" loading="lazy"><img src="/assets/img/en/iphone-02.jpg" alt="" loading="lazy"><img src="/assets/img/en/iphone-03.jpg" alt="" loading="lazy"><img src="/assets/img/en/iphone-04.jpg" alt="" loading="lazy"><img src="/assets/img/en/iphone-05.jpg" alt="" loading="lazy"><img src="/assets/img/en/iphone-06.jpg" alt="" loading="lazy"></div><button class="nav next" type="button" aria-label="Siguiente">›</button></div></div></section>
+<section class="pricing" id="gratis"><div class="wrap">
+<h2>Gratis, para todos.</h2>
+<p class="lead">Sin suscripciones, sin compras dentro de la app, sin publicidad. La hice para que cualquiera que estudie jazz pueda usarla entera.</p>
+<div class="plans one">
+<div class="plan pro"><p class="plan-name">Bird's Nest</p><p class="price">0 €</p><p class="plan-note">Todo, para siempre</p><ul><li>Más de 1400 standards, con listas y favoritos</li><li>La base en todos los estilos: swing, up tempo, bossa nova, two feel, balada con escobillas, vals, latin, funk, even eighths</li><li>La mezcla de la base: volúmenes, instrumentos apagados, piano solo con walking</li><li>Práctica: un fragmento para repetir, el tempo que sube, las 12 tonalidades, la forma de jam, los cambios de 4</li><li>Grabarte sobre la base</li><li>Tus play-alongs ordenados y asociados a los temas, con ecualizador, mono y un solo canal</li><li>Transcribir: ralentiza, transporta, bucle A-B, marcadores, separación de pistas</li><li>Metrónomo, afinador y bordón</li><li>Entrenador en todos los niveles y reto del día</li><li>Diario, sesión guiada, objetivo del día y widget</li></ul></div>
+</div>
+<p class="plans-foot">En iPhone, iPad y Mac. Sin cuenta: lo que estudias se queda en tu dispositivo.</p>
+<p class="plans-foot"><a href="/es/apoyar">Si te sirve, puedes apoyarme →</a></p>
+</div></section>
+<section><div class="wrap promises"><div class="promise"><b>Para tu instrumento</b><span>Saxo soprano, alto, tenor y barítono, instrumentos en Si♭ y en Mi♭, en Do y en clave de fa.</span></div><div class="promise"><b>Sin cuenta</b><span>Abres la app y tocas. Sin registros y sin publicidad.</span></div><div class="promise"><b>Tus datos son tuyos</b><span>Lo que estudias se queda en tu dispositivo. No recojo nada.</span></div></div></section>
+</main>
+<footer><div class="wrap">
+<span class="sp">© 2027 Matteo Bolognini</span>
+<a href="/es/sobre-mi">Sobre mí</a>
+<a href="/es/soporte">Soporte</a>
+<a href="/es/privacidad">Privacidad</a>
+<a href="/es/apoyar">Apoyar</a>
+</div></footer>
+</body>
+</html>

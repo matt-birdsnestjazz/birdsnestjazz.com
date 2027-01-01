@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bird's Nest — L'app pour travailler le jazz</title>
+<meta name="description" content="L'app que j'utilise chaque jour pour travailler le jazz : mes play-alongs bien rangés, plus de 1400 standards, un groupe toujours prêt, la transcription, un métronome, un accordeur et de l'entraînement de l'oreille. Pour iPhone, iPad et Mac.">
+<meta name="theme-color" content="#0b0907">
+<meta property="og:title" content="Bird's Nest — L'app pour travailler le jazz">
+<meta property="og:description" content="L'app que j'utilise chaque jour pour travailler le jazz : mes play-alongs bien rangés, plus de 1400 standards, un groupe toujours prêt, la transcription, un métronome, un accordeur et de l'entraînement de l'oreille. Pour iPhone, iPad et Mac.">
+<meta property="og:image" content="https://birdsnestjazz.com/assets/img/icona.png">
+<script>/* Un indirizzo vecchio (privacy.html, index.html) si vede pulito, senza ricaricare. */
+if (/\.html$/.test(location.pathname)) history.replaceState(null, "", location.pathname.replace(/(index)?\.html$/, "") + location.search + location.hash);</script>
+<link rel="canonical" href="https://birdsnestjazz.com/fr/">
+<link rel="alternate" hreflang="it" href="https://birdsnestjazz.com/">
+<link rel="alternate" hreflang="en" href="https://birdsnestjazz.com/en/">
+<link rel="alternate" hreflang="de" href="https://birdsnestjazz.com/de/">
+<link rel="alternate" hreflang="es" href="https://birdsnestjazz.com/es/">
+<link rel="alternate" hreflang="fr" href="https://birdsnestjazz.com/fr/">
+<link rel="alternate" hreflang="x-default" href="https://birdsnestjazz.com/">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/stile.css?v=7d4d4c67">
+<script>/* Le animazioni partono solo se il movimento non è ridotto. */
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("anim");</script>
+<script src="/assets/animazioni.js?v=61e92c38" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/fr/" aria-label="Bird's Nest"><img src="/assets/img/icona.png" alt=""><span>Bird's Nest</span></a>
+<nav><a href="/fr/#fonctions" class="wide">Fonctions</a><a href="/fr/#gratuit" class="wide">Gratuit</a><a href="/fr/a-propos" class="wide">Qui je suis</a><a href="/fr/assistance" class="wide">Assistance</a><a href="/fr/confidentialite" class="wide">Confidentialité</a><a href="/fr/soutenir" class="give-nav">Soutenir</a><details class="langs"><summary aria-label="Langue"><span class="flag">🇫🇷</span><span class="code">FR</span></summary><ul><li><a href="/" hreflang="it" lang="it"><span class="flag">🇮🇹</span>Italiano</a></li><li><a href="/en/" hreflang="en" lang="en"><span class="flag">🇬🇧</span>English</a></li><li><a href="/de/" hreflang="de" lang="de"><span class="flag">🇩🇪</span>Deutsch</a></li><li><a href="/es/" hreflang="es" lang="es"><span class="flag">🇪🇸</span>Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" aria-current="true"><span class="flag">🇫🇷</span>Français</a></li></ul></details><details class="menu"><summary aria-label="Menu"><svg class="ico-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ico-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary><ul><li><a href="/fr/#fonctions">Fonctions</a></li><li><a href="/fr/#gratuit">Gratuit</a></li><li><a href="/fr/a-propos">Qui je suis</a></li><li><a href="/fr/assistance">Assistance</a></li><li><a href="/fr/confidentialite">Confidentialité</a></li></ul></details></nav>
+</div></header>
+<script>/* I menu (lingue e tendina) si chiudono toccando fuori o scegliendo una voce; se ne apre uno alla volta. */
+document.addEventListener("click", e => document.querySelectorAll(".top details[open]").forEach(d => { if (!d.contains(e.target) || e.target.closest("a")) d.open = false; }));
+document.querySelectorAll(".top details").forEach(d => d.addEventListener("toggle", () => { if (d.open) document.querySelectorAll(".top details[open]").forEach(o => { if (o !== d) o.open = false; }); }));
+document.addEventListener("keydown", e => { if (e.key === "Escape") document.querySelectorAll(".top details[open]").forEach(d => d.open = false); });</script>
+<main>
+<section class="hero"><div class="wrap">
+<div class="app-icon"><video src="/assets/img/avvio.mp4" poster="/assets/img/icona.png" autoplay muted playsinline loop aria-hidden="true"></video></div>
+<h1>L'app que j'utilise chaque jour<br><em>pour travailler le jazz.</em></h1>
+<p class="lead">Tout mon matériel était éparpillé sur mon ordinateur, et pour relever un solo, j'utilisais trois logiciels différents. Alors je me suis fait une app qui réunit tout au même endroit : mes play-alongs, les morceaux, la transcription, l'harmonie et l'oreille.</p>
+<p class="sign">— <a href="/fr/a-propos">Matteo, saxophoniste</a></p>
+<div class="cta"><span class="badge"> Bientôt sur l'App Store</span></div>
+<p class="devices">iPhone · iPad · Mac</p>
+</div></section>
+<section class="showcase"><div class="wrap"><img src="/assets/img/en/mac-6-oggi.png" alt="Bird's Nest"></div></section>
+<section class="features" id="fonctions"><div class="wrap">
+<article class="feature">
+<div class="text"><p class="kicker">Les morceaux</p><h2>Plus de 1400 standards, et tes play-alongs.</h2><p>Les grilles sont prêtes à jouer, déjà dans la tonalité de ton instrument, et tu peux les corriger ou écrire les tiennes. Tu relies le dossier où tu ranges tes play-alongs, et l'app les classe par volume et par disque et les associe aux morceaux : tu ouvres un standard, et l'enregistrement est déjà là. Comme ça, tu joues avec de vrais musiciens, ceux que tu as choisis.</p></div>
+<div class="shot"><img src="/assets/img/en/mac-2-brani.png" alt="Les morceaux" loading="lazy"></div>
+</article>
+<article class="feature">
+<div class="text"><p class="kicker">L'accompagnement</p><h2>Un groupe toujours prêt.</h2><p>Quand tu n'as pas d'enregistrement, l'app joue avec toi : batterie, contrebasse et piano, dans toutes les tonalités et à tous les tempos, du swing à la bossa. Ça ne remplace pas de vrais musiciens, mais je l'ai retravaillé jusqu'à ce qu'il me plaise vraiment.</p></div>
+<div class="shot"><img src="/assets/img/en/mac-1-base.png" alt="L'accompagnement" loading="lazy"></div>
+</article>
+<article class="feature">
+<div class="text"><p class="kicker">Transcrire</p><h2>Relever un solo sans devenir fou.</h2><p>Avant, j'ouvrais l'audio dans un logiciel, je le ralentissais dans un autre, et je ne retrouvais jamais où je m'étais arrêté. Ici, tu ouvres le fichier, tu le ralentis sans changer la hauteur, tu poses des repères et tu boucles un passage de A à B. Si besoin, tu sépares batterie, basse et piano des vents pour mieux entendre le soliste.</p></div>
+<div class="shot"><img src="/assets/img/en/mac-3-trascrivi.png" alt="Transcrire" loading="lazy"></div>
+</article>
+<article class="feature">
+<div class="text"><p class="kicker">Métronome et accordeur</p><h2>Le tempo et la justesse.</h2><p>Un métronome avec une vraie batterie, des mesures composées et une échelle de tempos pour monter petit à petit. L'accordeur te dit tout de suite si tu es trop bas ou trop haut.</p></div>
+<div class="shot"><img src="/assets/img/en/mac-4-metronomo.png" alt="Métronome et accordeur" loading="lazy"></div>
+</article>
+<article class="feature">
+<div class="text"><p class="kicker">Entraîneur</p><h2>Un peu d'oreille chaque jour.</h2><p>Intervalles, accords, gammes, lecture et clavier, du plus facile au plus dur. Dix minutes par jour, ça vaut mieux qu'un après-midi entier de temps en temps.</p></div>
+<div class="shot"><img src="/assets/img/en/mac-5-allenatore.png" alt="Entraîneur" loading="lazy"></div>
+</article>
+<article class="feature">
+<div class="text"><p class="kicker">Journal de travail</p><h2>Ton travail se note tout seul.</h2><p>Chaque fois que tu travailles, l'app le note : minutes, jours d'affilée et objectif du jour. Voir les jours d'affilée aide plus que je ne l'aurais cru.</p></div>
+<div class="shot phone"><img src="/assets/img/en/iphone-oggi.jpg" alt="Journal de travail" loading="lazy"></div>
+</article>
+</div></section>
+<section class="grows"><div class="wrap">
+<h2>Je la mets à jour en continu.</h2>
+<p>Bird's Nest grandit avec ce que me suggèrent les amis avec qui je joue et avec les idées que je croise. S'il te manque quelque chose, écris-moi.</p>
+<p><a href="/fr/a-propos">Qui je suis →</a></p>
+</div></section>
+<section class="phones"><div class="wrap"><h2>Dans ta poche aussi.</h2><div class="carousel"><button class="nav prev" type="button" aria-label="Précédent">‹</button><div class="strip"><img src="/assets/img/en/iphone-01.jpg" alt="" loading="lazy"><img src="/assets/img/en/iphone-02.jpg" alt="" loading="lazy"><img src="/assets/img/en/iphone-03.jpg" alt="" loading="lazy"><img src="/assets/img/en/iphone-04.jpg" alt="" loading="lazy"><img src="/assets/img/en/iphone-05.jpg" alt="" loading="lazy"><img src="/assets/img/en/iphone-06.jpg" alt="" loading="lazy"></div><button class="nav next" type="button" aria-label="Suivant">›</button></div></div></section>
+<section class="pricing" id="gratuit"><div class="wrap">
+<h2>Gratuit, pour tout le monde.</h2>
+<p class="lead">Pas d'abonnement, pas d'achats intégrés, pas de publicité. Je l'ai faite pour que tous ceux qui étudient le jazz puissent l'utiliser en entier.</p>
+<div class="plans one">
+<div class="plan pro"><p class="plan-name">Bird's Nest</p><p class="price">0 €</p><p class="plan-note">Tout, pour toujours</p><ul><li>Plus de 1400 standards, avec playlists et favoris</li><li>L'accompagnement dans tous les styles : swing, up tempo, bossa nova, two feel, ballade aux balais, valse, latin, funk, even eighths</li><li>Le mixage de l'accompagnement : volumes, instruments coupés, piano seul avec walking</li><li>Pratique : un passage à répéter, le tempo qui monte, les 12 tonalités, la forme jam, les échanges de 4</li><li>T'enregistrer sur l'accompagnement</li><li>Tes play-alongs rangés et associés aux morceaux, avec égaliseur, mono et un seul canal</li><li>Transcrire : ralentir, transposer, boucle A-B, signets, séparation des pistes</li><li>Métronome, accordeur et bourdon</li><li>Entraîneur à tous les niveaux et défi du jour</li><li>Journal, séance guidée, objectif du jour et widget</li></ul></div>
+</div>
+<p class="plans-foot">Sur iPhone, iPad et Mac. Pas de compte : ce que tu travailles reste sur ton appareil.</p>
+<p class="plans-foot"><a href="/fr/soutenir">Si elle t'aide, tu peux me soutenir →</a></p>
+</div></section>
+<section><div class="wrap promises"><div class="promise"><b>Pour ton instrument</b><span>Saxophone soprano, alto, ténor et baryton, instruments en Si♭ et en Mi♭, en Ut et en clé de fa.</span></div><div class="promise"><b>Pas de compte</b><span>Tu ouvres l'app et tu joues. Pas d'inscription, pas de publicité.</span></div><div class="promise"><b>Tes données restent à toi</b><span>Ce que tu travailles reste sur ton appareil. Je ne collecte rien.</span></div></div></section>
+</main>
+<footer><div class="wrap">
+<span class="sp">© 2027 Matteo Bolognini</span>
+<a href="/fr/a-propos">Qui je suis</a>
+<a href="/fr/assistance">Assistance</a>
+<a href="/fr/confidentialite">Confidentialité</a>
+<a href="/fr/soutenir">Soutenir</a>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Bird's Nest</title>
+<meta name="description" content="The most common questions. If you can't find the answer, write to me.">
+<meta name="theme-color" content="#0b0907">
+<meta property="og:title" content="Support — Bird's Nest">
+<meta property="og:description" content="The most common questions. If you can't find the answer, write to me.">
+<meta property="og:image" content="https://birdsnestjazz.com/assets/img/icona.png">
+<script>/* Un indirizzo vecchio (privacy.html, index.html) si vede pulito, senza ricaricare. */
+if (/\.html$/.test(location.pathname)) history.replaceState(null, "", location.pathname.replace(/(index)?\.html$/, "") + location.search + location.hash);</script>
+<link rel="canonical" href="https://birdsnestjazz.com/en/support">
+<link rel="alternate" hreflang="it" href="https://birdsnestjazz.com/supporto">
+<link rel="alternate" hreflang="en" href="https://birdsnestjazz.com/en/support">
+<link rel="alternate" hreflang="de" href="https://birdsnestjazz.com/de/hilfe">
+<link rel="alternate" hreflang="es" href="https://birdsnestjazz.com/es/soporte">
+<link rel="alternate" hreflang="fr" href="https://birdsnestjazz.com/fr/assistance">
+<link rel="alternate" hreflang="x-default" href="https://birdsnestjazz.com/supporto">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/stile.css?v=7d4d4c67">
+<script>/* Le animazioni partono solo se il movimento non è ridotto. */
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("anim");</script>
+<script src="/assets/animazioni.js?v=61e92c38" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/en/" aria-label="Bird's Nest"><img src="/assets/img/icona.png" alt=""><span>Bird's Nest</span></a>
+<nav><a href="/en/#features" class="wide">Features</a><a href="/en/#free" class="wide">Free</a><a href="/en/about" class="wide">About me</a><a href="/en/support" aria-current="page" class="wide">Support</a><a href="/en/privacy" class="wide">Privacy</a><a href="/en/donate" class="give-nav">Donate</a><details class="langs"><summary aria-label="Language"><span class="flag">🇬🇧</span><span class="code">EN</span></summary><ul><li><a href="/supporto" hreflang="it" lang="it"><span class="flag">🇮🇹</span>Italiano</a></li><li><a href="/en/support" hreflang="en" lang="en" aria-current="true"><span class="flag">🇬🇧</span>English</a></li><li><a href="/de/hilfe" hreflang="de" lang="de"><span class="flag">🇩🇪</span>Deutsch</a></li><li><a href="/es/soporte" hreflang="es" lang="es"><span class="flag">🇪🇸</span>Español</a></li><li><a href="/fr/assistance" hreflang="fr" lang="fr"><span class="flag">🇫🇷</span>Français</a></li></ul></details><details class="menu"><summary aria-label="Menu"><svg class="ico-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ico-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary><ul><li><a href="/en/#features">Features</a></li><li><a href="/en/#free">Free</a></li><li><a href="/en/about">About me</a></li><li><a href="/en/support" aria-current="page">Support</a></li><li><a href="/en/privacy">Privacy</a></li></ul></details></nav>
+</div></header>
+<script>/* I menu (lingue e tendina) si chiudono toccando fuori o scegliendo una voce; se ne apre uno alla volta. */
+document.addEventListener("click", e => document.querySelectorAll(".top details[open]").forEach(d => { if (!d.contains(e.target) || e.target.closest("a")) d.open = false; }));
+document.querySelectorAll(".top details").forEach(d => d.addEventListener("toggle", () => { if (d.open) document.querySelectorAll(".top details[open]").forEach(o => { if (o !== d) o.open = false; }); }));
+document.addEventListener("keydown", e => { if (e.key === "Escape") document.querySelectorAll(".top details[open]").forEach(d => d.open = false); });</script>
+<main class="doc">
+<h1>Support</h1>
+<p class="date">The most common questions. If you can't find the answer, write to me.</p>
+<details><summary>How do I choose my instrument?</summary><p>On the Today page, tap the instrument name at the top right. You can have several profiles, for example alto and tenor: chords and backing tracks follow the one you pick.</p></details><details><summary>How do I change the key or tempo of a backing track?</summary><p>Open a tune and choose Backing track: tempo and key are at the bottom. You can change them while it plays.</p></details><details><summary>I can't hear the backing track.</summary><p>Check the device volume and the audio output. On iPhone and iPad it's in Settings › Audio; on the Mac you can pick the output in the app's Settings.</p></details><details><summary>How do I import a recording to transcribe?</summary><p>In Transcribe, tap “Import a song” and pick an audio file from the Files app (or from the Finder on the Mac).</p></details><details><summary>Splitting the parts is slow.</summary><p>Splitting a recording takes a lot of computing and happens entirely on your device: on iPhone it can take a few minutes. The first time, the app downloads the model that suits your device from the App Store.</p></details><details><summary>How do I back up my data?</summary><p>In Settings › Backup, tap “Export a backup” and save it wherever you like. “Restore from a backup” brings it back, even on another device.</p></details><details><summary>Is it really all free?</summary><p>Yes. The whole app, with no subscriptions, no in-app purchases and no ads. I made it for my own practice, and I want anyone to be able to use it.</p></details><details><summary>Which devices does it run on?</summary><p>iPhone and iPad with iOS 17 or later, Mac with macOS 14 Sonoma or later.</p></details>
+<div class="contact"><h2 style="margin-top:0">Write to me</h2><p>For problems, ideas or feedback: <a href="mailto:support@birdsnestjazz.com">support@birdsnestjazz.com</a></p></div>
+</main>
+<footer><div class="wrap">
+<span class="sp">© 2027 Matteo Bolognini</span>
+<a href="/en/about">About me</a>
+<a href="/en/support">Support</a>
+<a href="/en/privacy">Privacy</a>
+<a href="/en/donate">Donate</a>
+</div></footer>
+</body>
+</html>
